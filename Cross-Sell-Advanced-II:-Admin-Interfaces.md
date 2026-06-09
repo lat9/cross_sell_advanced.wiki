@@ -18,17 +18,15 @@ A new set of configuration settings (***Cross Sell Advanced II***) enables an ad
 
 The `Catalog :: Cross Sell Advanced II` tool provides an admin with the means to define the cross-sell product relationships.  On initial entry to the tool, a form is provided through which a new product with cross-sells can be defined and the current products with cross-sells are displayed:
 
-![Cross Sell Advanced II: Initial Display](https://github.com/user-attachments/assets/7fb016bd-386f-457a-b1ab-d4828f08598d)
-
+![Cross Sell Advanced II: Initial Display](https://github.com/user-attachments/assets/3091ab4f-4ba3-4c1a-a436-7bbf3efb6496)
 
 From that display, the admin creates a new cross-sell product by choosing a current product category and then a specific product.  On selection (and clicking the associated "New" button) or by clicking the "Edit" button associated with a currently-defined product with cross-sells, the tool's cross-sell manager displays.  Clicking the "Delete" button for a currently-defined product with cross-sells results (after confirmation) in that product's cross-sells being removed.
 
 The tool's cross-sell manager provides a display similar to:
 
-![Cross Sell Advanced II: Managing Cross Sells](https://github.com/user-attachments/assets/9180cf1f-bcdb-4695-aa67-6c3074bb0433)
+![Cross Sell Advanced II: Managing Cross Sells](https://github.com/user-attachments/assets/7342e067-dafa-403c-88af-acd868310957)
 
-
-It's through this page of the tool that an admin can manage the products to be cross-sold for the current 'main' product; for the above case, it's for the **Matrox G400 32MB** product.
+It's through this page of the tool that an admin can manage the products to be cross-sold for the current 'main' product; for the above case, it's for the **Matrox G200 MMS** product.
 
 | Form Section                | Usage Description                                            |
 | --------------------------- | ------------------------------------------------------------ |
