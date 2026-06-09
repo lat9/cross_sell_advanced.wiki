@@ -1,4 +1,4 @@
-Part of the plugin's installation requires some 'hand-editing' of various `tpl_xxx_info_display.php` files:
+For versions _prior to_ v3.0.0, part of the plugin's installation requires some 'hand-editing' of various `tpl_xxx_info_display.php` files; for v3.0.0 and later, these 'hand-edits' must be removed or the "Related Products" block will display twice!
 
 1. tpl_document_general_info_display.php
 2. tpl_document_product_info_display.php
